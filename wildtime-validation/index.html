@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="fr-CA">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Classement Wildtime · Prévalidation</title>
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="description" content="Classement Wildtime en prévalidation privée avant publication Canal Rodéo.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <header class="page-header">
+    <nav class="topbar" aria-label="Prévalidation">
+      <img src="./assets/canal-rodeo-logo.webp" alt="Canal Rodéo">
+      <div class="topbar-status">
+        <span class="badge badge-private">URL cachée</span>
+        <span class="badge badge-draft">Non publié</span>
+      </div>
+    </nav>
+
+    <section class="hero">
+      <div>
+        <p class="eyebrow">Wildtime Production · Saison 2026</p>
+        <h1>Classement Wildtime</h1>
+        <p class="lead">Page privée pour valider le classement avant publication. Les données affichées servent à confirmer la structure, les disciplines, les statuts et le rendu public final.</p>
+      </div>
+      <aside class="approval-card">
+        <span class="approval-dot"></span>
+        <div>
+          <p class="eyebrow">Statut publication</p>
+          <strong>En validation</strong>
+          <span>Visible seulement avec l’URL directe.</span>
+        </div>
+      </aside>
+    </section>
+
+    <section class="summary-grid" aria-label="Résumé du classement">
+      <article>
+        <span>Disciplines</span>
+        <strong id="categoryCount">--</strong>
+        <small>Classements affichés</small>
+      </article>
+      <article>
+        <span>Concurrents</span>
+        <strong id="competitorCount">--</strong>
+        <small>Lignes à valider</small>
+      </article>
+      <article>
+        <span>Total affiché</span>
+        <strong id="totalMoney">--</strong>
+        <small>Bourses cumulées</small>
+      </article>
+      <article>
+        <span>Publication</span>
+        <strong>Bloquée</strong>
+        <small>Jusqu’à approbation</small>
+      </article>
+    </section>
+  </header>
+
+  <main class="ranking-shell">
+    <section class="ranking-toolbar" aria-label="Filtres">
+      <label class="search-field">
+        <span>Recherche</span>
+        <input id="searchInput" type="search" placeholder="Concurrent, cheval ou discipline">
+      </label>
+      <div class="filter-row" id="filterRow" aria-label="Filtrer par type"></div>
+    </section>
+
+    <section class="ranking-panel">
+      <div class="panel-title">
+        <div>
+          <p class="eyebrow">Aperçu classement</p>
+          <h2>Par discipline</h2>
+        </div>
+        <span class="badge badge-draft">Prévalidation</span>
+      </div>
+      <div id="standingsGrid" class="standings-grid"></div>
+    </section>
+  </main>
+
+  <script src="./app.js"></script>
+</body>
+</html>
